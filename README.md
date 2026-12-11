@@ -1,9 +1,9 @@
-\# 👋 Hi, I'm Muhamad Soleh Sulaeman\
-\
-\### 💻 Software Engineering Student · Web & Mobile Developer\
-\
+# 👋 Hi, I'm Muhamad Soleh Sulaeman\
+
+### 💻 Software Engineering Student · Web & Mobile Developer\
+
 🎓 D4 Teknologi Rekayasa Perangkat Lunak — Politeknik Negeri Subang\
-\
+
 Saya berfokus pada pengembangan aplikasi web dan mobile, perancangan sistem informasi, serta eksplorasi teknologi untuk membangun solusi digital yang fungsional, efisien, dan berkelanjutan.\
 \
 \<p align="left">\
