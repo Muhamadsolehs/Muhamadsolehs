@@ -71,18 +71,14 @@ Saya berfokus pada pengembangan aplikasi web dan mobile, perancangan sistem info
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Muhamadsolehs&layout=compact&hide_border=true&theme=dark" alt="Top Languages"/>
 </p>
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Muhamadsolehs&hide_border=true&theme=dark" alt="GitHub Contribution Streak"/>
-</p>
-
 ---
 
 ## 🌱 Areas of Interest
 
-* 🌐 Web Application Development
-* 📱 Mobile Application Development
-* 🧩 Software Design & System Analysis
-* 🔍 Technology Exploration & Continuous Learning
+- 🌐 Web Application Development
+- 📱 Mobile Application Development
+- 🧩 Software Design & System Analysis
+- 🔍 Technology Exploration & Continuous Learning
 
 ---
 
