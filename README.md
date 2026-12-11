@@ -67,8 +67,12 @@ Saya berfokus pada pengembangan aplikasi web dan mobile, perancangan sistem info
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Muhamadsolehs&show_icons=true&hide_border=true&rank_icon=github&theme=dark" alt="GitHub Stats"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Muhamadsolehs&show_icons=true&hide_border=true&rank_icon=github&theme=dark&count_private=true" alt="GitHub Stats"/>
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Muhamadsolehs&layout=compact&hide_border=true&theme=dark" alt="Top Languages"/>
+</p>
+
+<p align="center">
+  <img src="./assets/streak.svg" alt="GitHub Contribution Streak"/>
 </p>
 
 ---
