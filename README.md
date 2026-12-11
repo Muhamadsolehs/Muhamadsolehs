@@ -72,7 +72,7 @@ Saya berfokus pada pengembangan aplikasi web dan mobile, perancangan sistem info
 </p>
 
 <p align="center">
-  <img src="./assets/streak.svg" alt="GitHub Contribution Streak"/>
+  <img src="https://streak-stats.demolab.com?user=Muhamadsolehs&hide_border=true&theme=dark&timezone=Asia%2FJakarta" alt="GitHub Contribution Streak"/>
 </p>
 
 ---
