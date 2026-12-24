@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Muhamad Soleh Sulaemann
+# 👋 Hi, I'm Muhamad Soleh Sulaeman
 
 ### 💻 Software Engineering Student · Web & Mobile Developer
 
